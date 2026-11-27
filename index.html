@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" data-type="place" data-radius="sharp" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Optimum Fitness &amp; Cafe: gym and healthy cafe in Yogyakarta</title>
+<meta name="description" content="Weights, classes, a sauna and a healthy cafe on Jl. R.W. Monginsidi in Karangwaru, Yogyakarta. Day pass Rp 75.000, monthly Rp 275.000.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Optimum Fitness &amp; Cafe: gym and healthy cafe in Yogyakarta">
+<meta property="og:description" content="Gym, classes, sauna and a healthy cafe in Karangwaru, open from 06:00.">
+<meta property="og:image" content="assets/img/storefront-1280.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f5f3">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..600&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f6f5f3; --p-surface: #ebe9e6; --p-ink: #141414; --p-muted: #676766;
+  --p-accent: #c8102e; --p-accent-ink: #f6f5f3; --p-action: #c8102e; --p-action-ink: #f6f5f3;
+  --p-inv-bg: #141414; --p-inv-surface: #212120; --p-inv-ink: #f6f5f3; --p-inv-muted: #979695;
+  --p-inv-accent: #c8102e; --p-inv-accent-ink: #f6f5f3; --p-inv-action: #c8102e; --p-inv-action-ink: #f6f5f3;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+  /* the strip of four of their own photographs under the price groups */
+  #prices .strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); margin-top: var(--s-8); }
+  #prices .strip img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+  @media (max-width: 639px) { #prices .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); } }
+  .rows__value { font-variant-numeric: tabular-nums; }
+  /* reviews: a horizontal track of their photographs that moves with the page's scroll */
+  #reviews { --h: 2; position: relative; }
+  #reviews .rv-sticky { position: sticky; top: calc(var(--nav) + var(--s-7)); }
+  #reviews .rv-score { font: var(--display-weight) clamp(72px, 11vw, 168px)/0.9 var(--font-display); letter-spacing: -0.04em; margin: 0; }
+  #reviews .rv-score span { color: var(--p-accent); }
+  #reviews .rv-viewport { overflow: hidden; margin-top: var(--s-7); }
+  #reviews .rv-track { display: flex; gap: var(--s-5); width: max-content; will-change: transform; }
+  #reviews .rv-track img { height: clamp(220px, 34vh, 360px); width: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      #reviews .rv-track { animation: rv-slide linear both; animation-timeline: view(); animation-range: contain 0% contain 100%; }
+      @keyframes rv-slide { from { transform: translateX(0); } to { transform: translateX(calc(-100% + min(100vw - 2 * var(--gut), 1200px))); } }
+    }
+  }
+  @supports not (animation-timeline: view()) { #reviews .rv-viewport { overflow-x: auto; } }
+  @media (max-width: 639px) { #reviews .rv-track img { height: 220px; } }
+  .develop { margin: 0; overflow: hidden; }
+  .develop > img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .close__word { line-height: 1.05; overflow: visible; font-size: clamp(56px, 12vw, 172px); }
+  @media (max-width: 639px) { .close__word { font-size: 17vw; } }
+</style>
+</head>
+<body>
+<!-- type: place (gym with a cafe). deal: place hero, nav-split, footer-visit, rhythm surface-pairs, buttons arrow,
+     brand colours from the storefront (red, black, white), type bricolage, offer strip, type moment name (close-word).
+     moment: picture-develops on the visit photograph. Reviews section added on the client's request.
+     Photographs: only the gym's own (storefront and gym floor). -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#visit">Visit</a></div>
+      <div class="nav__item"><a class="nav__link" href="#prices">Prices</a></div>
+      <div class="nav__item"><a class="nav__link" href="#reviews">Reviews</a></div>
+    </nav>
+    <a class="nav__logo" href="#top">Optimum Fitness</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://www.openstreetmap.org/search?query=Jl.%20R.W.%20Monginsidi%20Karangwaru%20Yogyakarta">Get directions</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/storefront-780x975.webp 780w" sizes="100vw"><img src="assets/img/storefront-1920.webp" srcset="assets/img/storefront-960.webp 960w, assets/img/storefront-1280.webp 1280w, assets/img/storefront-1920.webp 1920w" sizes="100vw" width="1920" height="1440" alt="The Optimum Fitness building on Jl. R.W. Monginsidi, black and white stripes with the red logo" style="--ly-pos: 50% 42%" fetchpriority="high" data-source="client" data-subject="storefront"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Gym and healthy cafe in Karangwaru, Jogja</h1>
+        <p class="hero__lead">Weights, classes and a sauna, open 06:00 to 21:00, Sundays from 07:00.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="https://www.openstreetmap.org/search?query=Jl.%20R.W.%20Monginsidi%20Karangwaru%20Yogyakarta">Get directions<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="visit visit--card span-6">
+          <div class="visit__head"><h2 id="visit-h">Visit</h2><p class="t-small" data-open-now></p></div>
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Jl. R.W. Monginsidi<br>Karangwaru, Yogyakarta</address>
+              <a class="link" href="tel:+62274587377">(0274) 587377</a>
+              <a class="link" href="https://wa.me/6281807587377">WhatsApp 0818 0758 7377</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Asia/Jakarta"><dt data-days="mon-sat">Mon to Sat</dt><dd>06:00 to 21:00</dd><dt data-days="sun">Sun</dt><dd>07:00 to 21:00</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>Inside</span><span>Lockers, towels, sauna, free WiFi</span></li>
+            <li><span>Parking</span><span>Free, in front of the gym</span></li>
+          </ul>
+        </div>
+        <figure class="develop pl-photo span-6 start-7" data-moment="picture-develops"><img src="assets/img/overview.webp" alt="The gym floor from the upper level, red racks and cable machines by tall windows" width="900" height="600" loading="lazy" data-source="client" data-subject="gym floor"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="prices" style="--hm: 2" aria-labelledby="prices-h">
+    <div class="wrap">
+      <div class="section-head--split">
+        <h2 id="prices-h">Memberships and classes</h2>
+        <p>No registration fee. <a class="link" href="https://wa.me/6281807587377">Ask on WhatsApp</a></p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-4">
+          <p class="t-label">Memberships</p>
+          <ul class="rows">
+            <li><span class="rows__name">Day pass</span><span class="rows__value">Rp 75.000</span></li>
+            <li><span class="rows__name">One week</span><span class="rows__value">Rp 150.000</span></li>
+            <li><span class="rows__name">One month</span><span class="rows__value">Rp 275.000</span></li>
+            <li><span class="rows__name">Three months</span><span class="rows__value">Rp 750.000</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label">Longer and for two</p>
+          <ul class="rows">
+            <li><span class="rows__name">Six months</span><span class="rows__value">Rp 1.450.000</span></li>
+            <li><span class="rows__name">Twelve months</span><span class="rows__value">Rp 2.700.000</span></li>
+            <li><span class="rows__name">Couple, one month</span><span class="rows__value">Rp 500.000</span></li>
+            <li><span class="rows__name">Couple, twelve months</span><span class="rows__value">Rp 5.000.000</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label">Classes</p>
+          <ul class="rows">
+            <li><span class="rows__name">Pilates and yoga</span></li>
+            <li><span class="rows__name">Zumba and dance</span></li>
+            <li><span class="rows__name">Pound Fit</span></li>
+            <li><span class="rows__name">Aero Body Language</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="strip">
+        <a class="m-zoom" href="#reviews"><img src="assets/img/plates.webp" alt="Red and black plate-loaded machines with coloured weight plates" width="667" height="500" loading="lazy" data-source="client" data-subject="machines"></a>
+        <a class="m-zoom" href="#reviews"><img src="assets/img/floor.webp" alt="Red benches and racks along a mirrored wall" width="600" height="600" loading="lazy" data-source="client" data-subject="gym floor"></a>
+        <a class="m-zoom" href="#reviews"><img src="assets/img/racks.webp" alt="Red cable stations and racks under a high roof" width="600" height="600" loading="lazy" data-source="client" data-subject="racks"></a>
+        <a class="m-zoom" href="#reviews"><img src="assets/img/class.webp" alt="A stretching class with exercise balls in the studio" width="600" height="600" loading="lazy" data-source="client" data-subject="class"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <div class="rv-sticky">
+        <div class="section-head--split">
+          <h2 id="reviews-h">Reviews on Google Maps</h2>
+          <p><a class="link" href="https://maps.app.goo.gl/wpiGmfwJ5YydEuvx6">Read all 1,019 reviews</a></p>
+        </div>
+        <p class="rv-score">4.7<span>/5</span></p>
+        <div class="rv-viewport">
+          <div class="rv-track">
+            <img src="assets/img/overview.webp" alt="" width="900" height="600" loading="lazy">
+            <img src="assets/img/plates.webp" alt="" width="667" height="500" loading="lazy">
+            <img src="assets/img/class.webp" alt="" width="600" height="600" loading="lazy">
+            <img src="assets/img/floor.webp" alt="" width="600" height="600" loading="lazy">
+            <img src="assets/img/racks.webp" alt="" width="600" height="600" loading="lazy">
+            <img src="assets/img/storefront-960.webp" alt="" width="960" height="720" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Ten years of training on Monginsidi</h2><p class="t-lead">Day pass Rp 75.000, no registration fee.</p></div>
+        <a class="btn btn--primary" href="https://www.openstreetmap.org/search?query=Jl.%20R.W.%20Monginsidi%20Karangwaru%20Yogyakarta">Get directions<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Optimum</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">Jl. R.W. Monginsidi, Karangwaru</address>
+          <p><a class="link" href="tel:+62274587377">(0274) 587377</a></p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Opening hours</h3>
+          <dl class="hours" data-tz="Asia/Jakarta"><dt data-days="mon-sat">Mon to Sat</dt><dd>06:00 to 21:00</dd><dt data-days="sun">Sun</dt><dd>07:00 to 21:00</dd></dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Optimum Fitness &amp; Cafe</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="https://www.openstreetmap.org/search?query=Jl.%20R.W.%20Monginsidi%20Karangwaru%20Yogyakarta">Get directions</a>
+  <a class="btn btn--secondary" href="tel:+62274587377">Call</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
